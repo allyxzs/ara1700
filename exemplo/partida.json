@@ -1,0 +1,21 @@
+{
+  "minute": 67,
+  "home": {
+    "name": "Verde FC", "formation": "4-3-3", "goals": 2, "xg": 1.84,
+    "shots": 12, "shots_on_target": 6, "possession": 56, "passes": 438,
+    "pass_accuracy": 85, "pressing": 71, "field_tilt": 58, "corners": 5,
+    "fouls": 9, "yellow_cards": 1, "fatigue": 64,
+    "last15_xg": 0.18, "last15_shots": 2,
+    "attack_left": 41, "attack_center": 30, "attack_right": 29,
+    "conceded_left": 30, "conceded_center": 38, "conceded_right": 32
+  },
+  "away": {
+    "name": "Azul EC", "formation": "4-2-3-1", "goals": 1, "xg": 1.21,
+    "shots": 9, "shots_on_target": 3, "possession": 44, "passes": 351,
+    "pass_accuracy": 81, "pressing": 78, "field_tilt": 42, "corners": 7,
+    "fouls": 12, "yellow_cards": 3, "fatigue": 73,
+    "last15_xg": 0.52, "last15_shots": 5,
+    "attack_left": 33, "attack_center": 36, "attack_right": 31,
+    "conceded_left": 44, "conceded_center": 31, "conceded_right": 25
+  }
+}
